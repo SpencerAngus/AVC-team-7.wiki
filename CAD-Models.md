@@ -4,7 +4,9 @@
 ![](http://i.imgur.com/00ZTo8A.png)
 ![](http://i.imgur.com/P7XLNq2.png)
 ![](http://i.imgur.com/Gtohmre.png)
+***
 
 **Motor Mount**
 
 ![](http://i.imgur.com/YVlP7js.png)
+*http://www.nfpmotor.com/images/products/DC%20gear%20motor/N20.png*
