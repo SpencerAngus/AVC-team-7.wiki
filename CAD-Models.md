@@ -3,10 +3,10 @@
 ![](http://i.imgur.com/P5B6JF8.jpg)
 ![](http://i.imgur.com/00ZTo8A.png)
 
-Early Version
+Early Prototype
 ![](http://i.imgur.com/P7XLNq2.png)
 
-Final Version
+Version 1.0
 ![](http://i.imgur.com/Gtohmre.png)
 ***
 
