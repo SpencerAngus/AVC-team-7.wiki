@@ -10,3 +10,6 @@
 
 ![](http://i.imgur.com/YVlP7js.png)
 *http://www.nfpmotor.com/images/products/DC%20gear%20motor/N20.png*
+
+![](http://i.imgur.com/3Ys7D7M.jpg)
+![](http://i.imgur.com/mSn3GGx.png)
