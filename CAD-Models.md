@@ -20,3 +20,7 @@ Version 1.0
 
 V1.1 - Screw plates extended for screw to fit
 ![](http://i.imgur.com/k5EKvIO.png)
+***
+
+**Camera Mount**
+![](http://i.imgur.com/ZPjLVBl.png)
