@@ -24,3 +24,23 @@ V1.1 - Screw plates extended for screw to fit
 
 **Camera Mount**
 ![](http://i.imgur.com/ZPjLVBl.png)
+
+
+**Battery Holder**
+Concept 1
+![](http://i.imgur.com/BbfhmSH.png)
+Sketchup 1
+![](http://i.imgur.com/EQ9AmTs.jpg)
+Printing Failed, object was too complicated.
+
+Concept 2
+![](http://i.imgur.com/aT8xN4f.jpg)
+Concept two not developed further. Alternative solution found.
+
+
+**Sensor Mounts**
+Sensor attachment beam
+![](http://i.imgur.com/4diQtnn.jpg)
+
+Sensor Brace
+![](http://i.imgur.com/dt2me7v.jpg)
