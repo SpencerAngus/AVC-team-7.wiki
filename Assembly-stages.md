@@ -11,4 +11,4 @@ Stage Four: Battery Holder
 ![](http://imgur.com/7ntFpSH)
 
 Stage Five: Sensors and Sensor Mounts
-![](http://imgur.com/GWSvl7C)
+![](http://i.imgur.com/GWSvl7C.jpg)
